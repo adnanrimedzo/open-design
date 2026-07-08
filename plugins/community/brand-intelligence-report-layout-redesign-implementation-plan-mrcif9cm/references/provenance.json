@@ -1,0 +1,33 @@
+{
+  "candidateId": "2086e8b4-0a04-4336-8038-74ce059d3525",
+  "projectId": "400814b5-c542-4dfe-8376-289066b29e0f",
+  "runId": "75e31b70-3968-48b6-ab71-914856379c74",
+  "conversationId": "92f60a18-5f10-4a57-ad9d-9753112854c4",
+  "provenance": {
+    "summary": "Detected from docs/superpowers/plans/2026-07-05-brand-intelligence-report-layout-redesign.md, docs/superpowers/plans/2026-07-05-brand-intelligence-report-agentic-composer.md, docs/superpowers/plans/2026-07-04-question-page-agentic-narration.md after a successful run.",
+    "detectedAt": 1783541188808
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "docs/superpowers/plans/2026-07-05-brand-intelligence-report-layout-redesign.md",
+      "label": "docs/superpowers/plans/2026-07-05-brand-intelligence-report-layout-redesign.md",
+      "size": 31435,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "docs/superpowers/plans/2026-07-05-brand-intelligence-report-agentic-composer.md",
+      "label": "docs/superpowers/plans/2026-07-05-brand-intelligence-report-agentic-composer.md",
+      "size": 75442,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "docs/superpowers/plans/2026-07-04-question-page-agentic-narration.md",
+      "label": "docs/superpowers/plans/2026-07-04-question-page-agentic-narration.md",
+      "size": 26800,
+      "copied": true
+    }
+  ]
+}
